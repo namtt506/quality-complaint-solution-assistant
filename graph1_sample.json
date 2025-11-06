@@ -1,0 +1,60 @@
+{
+  "@context": {
+    "ccir": "http://example.org/ccir#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "ccir:MDCC-2023-043",
+      "@type": "ccir:CustomerComplaint",
+      "ccir:complaintNumber": "MDCC-2023-043",
+      "ccir:dateReceived": "2023-08-07",
+      "ccir:product": "ccir:V10_Impeller_STL",
+      "ccir:lotNumber": "221020-M",
+      "ccir:customerPartNumber": "252962-01",
+      "ccir:stlPartNumber": "C95-DYV10004",
+      "ccir:complainantName": "Lovely May Cosico",
+      "ccir:complainantOrganization": "Dyson Operations Ltd., Philippines",
+      "ccir:receivedBy": "ccir:MullaiArasan"
+    },
+    {
+      "@id": "ccir:V10_Impeller_STL",
+      "@type": "ccir:Product"
+    },
+    {
+      "@id": "ccir:MullaiArasan",
+      "@type": "ccir:Person",
+      "ccir:name": "Mullai Arasan",
+      "ccir:department": "QA",
+      "ccir:role": "Complaint investigation Lead"
+    },
+    {
+      "@id": "ccir:GohPeiSun",
+      "@type": "ccir:Person",
+      "ccir:name": "Goh, Pei Sun",
+      "ccir:department": "QA",
+      "ccir:role": "Sr QA Manager"
+    },
+    {
+      "@id": "ccir:Balaji",
+      "@type": "ccir:Person",
+      "ccir:name": "Balaji",
+      "ccir:department": "Production",
+      "ccir:role": "Production Manager"
+    },
+    {
+      "@id": "ccir:ChiLoong",
+      "@type": "ccir:Person",
+      "ccir:name": "Chi Loong",
+      "ccir:department": "Production",
+      "ccir:role": "Production Leader – Containment coordinator"
+    },
+    {
+      "@id": "ccir:YenLeong",
+      "@type": "ccir:Person",
+      "ccir:name": "Yen Leong",
+      "ccir:department": "Engineering",
+      "ccir:role": "Engineer – Corrective action coordinator"
+    }
+  ]
+}

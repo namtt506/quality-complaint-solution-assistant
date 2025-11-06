@@ -1,0 +1,22 @@
+[
+    {
+      "instruction": "请用一句话总结客户投诉事件",
+      "input": "MDCC-2024-008，Assy Cover Cosmetic，Lot 1000018382",
+      "output": "Illumina 发现 cosmetic cover 漏印 UV 标记，共涉及 17952 pcs，已分拣无额外不良。"
+    },
+    {
+      "instruction": "给出鱼骨图根因分析结果",
+      "input": "UV 标记缺失",
+      "output": "人：操作员误把未加工件放入成品车；机/料/法/环：N/A。"
+    },
+    {
+      "instruction": "列出已完成的短期纠正措施",
+      "input": "UV 标记缺失",
+      "output": "1. 黄/绿/红三色车区分未加工/成品/拒收；2. 临时 WI：操作员打点+写员工 ID，包装前全检。"
+    },
+    {
+      "instruction": "生成英文客户通知邮件",
+      "input": "CAPA 已完成，可关闭投诉",
+      "output": "Dear Illumina Team,\n\nCAPA for MDCC-2024-008 has been completed: color-coded trolleys, dot-mark verification, and a tray-level barcode system will prevent recurrence. All 17,952 pcs have been sorted with zero additional findings. The CCIR can be closed.\n\nBest regards,\nxxx Quality Dept."
+    }
+  ]

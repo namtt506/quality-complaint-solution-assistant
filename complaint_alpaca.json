@@ -1,0 +1,42 @@
+[
+    {
+      "instruction": "请判断客户投诉的问题类别",
+      "input": "Intuitive 发现 Cover Left 342864-03 外箱标签 Lot 24013，内袋标签 Lot 24012，要求隔离该批货物。",
+      "output": "包装问题-标签混批"
+    },
+    {
+      "instruction": "请提取产品、客户料号、批次及数量",
+      "input": "Cover Left STL 投诉：外箱标签 24013，内袋 24012，1 箱共 72 pcs。",
+      "output": "产品：Cover Left；客户料号：342864-03；涉及批次：24013/24012；数量：72 pcs"
+    },
+    {
+      "instruction": "用鱼骨图结论简述根本原因",
+      "input": "QC 同一天放行至两批标签，生产主管一次性把两叠标签交给包装员，连续贴标导致混批。",
+      "output": "人：包装员误拿标签；法：主管未分批发放，违反 FIFO；机/料/环/测：N/A"
+    },
+    {
+      "instruction": "列出纠正与预防措施",
+      "input": "MDCC-2024-029 标签混批事件",
+      "output": "纠正：1. 发 Quality Alert；2. 提供电子标签供客户重贴。预防：1. 修订 PWI 禁止同时发放多批标签；2. 培训；3. 扩展至 Cover Right/Tubing Plate"
+    },
+    {
+      "instruction": "判断是否需召回",
+      "input": "客户已自行隔离 1 箱并索要正确标签重贴，工厂无库存。",
+      "output": "无需召回；客户现场重贴即可"
+    },
+    {
+      "instruction": "生成给客户的 8D 报告摘要（中文）",
+      "input": "MDCC-2024-029 Cover Left 标签混批",
+      "output": "D2 问题描述：标签与实物不符；D3 遏制：客户隔离+提供电子标签；D4 根因：人+法；D5 纠正：质量警示+电子标签；D6 预防：SOP 修订+培训；D7 扩展：同类件同步执行；D8 结案：待客户确认"
+    },
+    {
+      "instruction": "把以下信息转成英文 1 句 summary",
+      "input": "Cover Left 342864-03 标签混批 24013/24012",
+      "output": "A lot mix-up occurred on Cover Left P/N 342864-03 where the carton label indicated Lot 24013 while the inner PE bag carried Lot 24012."
+    },
+    {
+      "instruction": "生成下一步行动邮件（英文）",
+      "input": "通知 Intuitive 已发送电子标签并等待回签",
+      "output": "Dear Intuitive Team,\n\nThe scanned barcode labels for Lots 24012 and 24013 have been emailed. Kindly confirm receipt and let us know if any further assistance is needed to relabel the quarantined cartons.\n\nBest regards,\nxxx Quality Dept."
+    }
+  ]

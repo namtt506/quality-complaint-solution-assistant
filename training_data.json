@@ -1,0 +1,50 @@
+[
+  {
+    "file_id": 41,
+    "filename": "test_complaint_with_analysis.txt",
+    "data": {
+      "complaint_data": {
+        "report_id": "CC-2023-003",
+        "product_and_customer_info": {
+          "product_name": "Scoop 20.5cc Red",
+          "complaint_type": "微生物超标",
+          "customer_name": "ABC医疗公司",
+          "event_description": "客户在收货检验时发现产品微生物检测结果超标"
+        },
+        "problem_description": {
+          "event_description": "SPC检测结果: 820 cfu/25 scoops，规格要求: <500 cfu/25 scoops",
+          "sample_available": true,
+          "similar_complaint": false
+        },
+        "root_cause_analysis": {
+          "probable_causes": [
+            "包装工人手套交叉污染",
+            "卷膜更换过程中接触内表面"
+          ]
+        }
+      },
+      "solution_data": {
+        "solutions": [
+          {
+            "id": "solution_1",
+            "description": "立即质量警报和产品隔离",
+            "actions": [
+              "发布质量警报通知所有相关部门",
+              "隔离相关批次产品",
+              "启动全面调查程序"
+            ],
+            "estimated_cost": 5000,
+            "estimated_time_days": 7,
+            "confidence": 0.95
+          }
+        ],
+        "root_cause_analysis": "包装过程中的交叉污染是主要原因",
+        "prevention_measures": [
+          "更新作业指导书要求每2小时更换手套",
+          "对卷膜库存进行定期拭子测试",
+          "增加包装过程中的质量检查点"
+        ]
+      }
+    }
+  }
+]

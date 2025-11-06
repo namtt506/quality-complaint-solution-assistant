@@ -1,0 +1,71 @@
+{
+  "@context": {
+    "ccir": "http://example.org/ccir#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "ccir:MDCC-2021-002",
+      "@type": "ccir:CustomerComplaint",
+      "ccir:complaintNumber": "MDCC-2021-002",
+      "ccir:revision": "02",
+      "ccir:dateReceived": "2021-03-02",
+      "ccir:product": "ccir:Scoop_18.1cc_Light_Blue_Film_Wrapped",
+      "ccir:lotNumber": "210217",
+      "ccir:customerPartNumber": "10058837",
+      "ccir:stlPartNumber": "M94-ABSC032",
+      "ccir:complainantName": "Muniandy",
+      "ccir:complainantOrganization": "Abbott Manufacturing Singapore Private Limited",
+      "ccir:receivedBy": "ccir:TngXinYee",
+      "ccir:complaintType": "Micro test (SPC) result out of specification",
+      "ccir:spcResult": 730,
+      "ccir:spcSpecification": "<500 cfu/25 scoops",
+      "ccir:implicatedSampleAvailable": true,
+      "ccir:dateSampleReceived": "2021-03-05"
+    },
+    {
+      "@id": "ccir:MDCC-2023-005",
+      "@type": "ccir:CustomerComplaint",
+      "ccir:complaintNumber": "MDCC-2023-005",
+      "ccir:revision": "00",
+      "ccir:dateReceived": "2023-01-31",
+      "ccir:product": "ccir:Spoon_Plastic_Peach_15.6ml",
+      "ccir:lotNumber": "00015970",
+      "ccir:customerPartNumber": "43706098",
+      "ccir:stlPartNumber": "M91-WYNU160E",
+      "ccir:complainantName": "Bee Leng",
+      "ccir:complainantOrganization": "Wyeth Nutritionals (Singapore) Pte Ltd",
+      "ccir:receivedBy": "ccir:PriyaDarsini",
+      "ccir:complaintType": "Defect - Colour variation"
+    },
+    {
+      "@id": "ccir:Scoop_18.1cc_Light_Blue_Film_Wrapped",
+      "@type": "ccir:Product"
+    },
+    {
+      "@id": "ccir:Spoon_Plastic_Peach_15.6ml",
+      "@type": "ccir:Product"
+    },
+    {
+      "@id": "ccir:TngXinYee",
+      "@type": "ccir:Person",
+      "ccir:name": "Tng Xin Yee",
+      "ccir:department": "QA",
+      "ccir:role": "QA Engineer"
+    },
+    {
+      "@id": "ccir:PriyaDarsini",
+      "@type": "ccir:Person",
+      "ccir:name": "Priya Darsini",
+      "ccir:department": "QA",
+      "ccir:role": "QA Engineer"
+    },
+    {
+      "@id": "ccir:MullaiArasan",
+      "@type": "ccir:Person",
+      "ccir:name": "Mullai Arasan",
+      "ccir:department": "QA",
+      "ccir:role": "Complaint Investigation Lead"
+    }
+  ]
+}

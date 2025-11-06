@@ -1,0 +1,342 @@
+{
+  "@context": {
+    "ccir": "http://example.org/ccir#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "ccir:MDCC-2021-002",
+      "@type": "ccir:CustomerComplaint",
+      "ccir:complaintNumber": "MDCC-2021-002",
+      "ccir:revision": "02",
+      "ccir:dateReceived": "2021-03-02",
+      "ccir:product": "ccir:Scoop_18.1cc_Light_Blue_Film_Wrapped",
+      "ccir:lotNumber": "210217",
+      "ccir:customerPartNumber": "10058837",
+      "ccir:stlPartNumber": "M94-ABSC032",
+      "ccir:complainantName": "Muniandy",
+      "ccir:complainantOrganization": "Abbott Manufacturing Singapore Private Limited",
+      "ccir:receivedBy": "ccir:TngXinYee",
+      "ccir:complaintType": "Micro test (SPC) result out of specification",
+      "ccir:spcResult": 730,
+      "ccir:spcSpecification": "<500 cfu/25 scoops",
+      "ccir:implicatedSampleAvailable": true,
+      "ccir:dateSampleReceived": "2021-03-05"
+    },
+    {
+      "@id": "ccir:MDCC-2023-005",
+      "@type": "ccir:CustomerComplaint",
+      "ccir:complaintNumber": "MDCC-2023-005",
+      "ccir:revision": "00",
+      "ccir:dateReceived": "2023-01-31",
+      "ccir:product": "ccir:Spoon_Plastic_Peach_15.6ml",
+      "ccir:lotNumber": "00015970",
+      "ccir:customerPartNumber": "43706098",
+      "ccir:stlPartNumber": "M91-WYNU160E",
+      "ccir:complainantName": "Bee Leng",
+      "ccir:complainantOrganization": "Wyeth Nutritionals (Singapore) Pte Ltd",
+      "ccir:receivedBy": "ccir:PriyaDarsini",
+      "ccir:complaintType": "Defect - Colour variation"
+    },
+    {
+      "@id": "ccir:MDCC-2023-002",
+      "@type": "ccir:CustomerComplaint",
+      "ccir:complaintNumber": "MDCC-2023-002",
+      "ccir:revision": "02",
+      "ccir:dateReceived": "2023-01-18",
+      "ccir:product": "ccir:Scoop_19.8cc_Dark_Blue",
+      "ccir:lotNumber": "230111, 230112, 230113",
+      "ccir:customerPartNumber": "10056859",
+      "ccir:stlPartNumber": "M91-ABSC051",
+      "ccir:complainantName": "Muniandy Manikkam",
+      "ccir:complainantOrganization": "Abbott Manufacturing Singapore Private Limited",
+      "ccir:receivedBy": "ccir:PriyaDarsini",
+      "ccir:complaintType": "Defect - Short molded (cavity 54)"
+    },
+    {
+      "@id": "ccir:MDCC-2023-043",
+      "@type": "ccir:CustomerComplaint",
+      "ccir:complaintNumber": "MDCC-2023-043",
+      "ccir:revision": "00",
+      "ccir:dateReceived": "2023-08-07",
+      "ccir:product": "ccir:V10_Impeller",
+      "ccir:lotNumber": "221020-M",
+      "ccir:customerPartNumber": "252962-01",
+      "ccir:stlPartNumber": "C95-DYV10004",
+      "ccir:complainantName": "Lovely May Cosico",
+      "ccir:complainantOrganization": "Dyson Operations Ltd., Philippines",
+      "ccir:receivedBy": "ccir:MullaiArasan",
+      "ccir:complaintType": "Particulate Matter / Defect - Fin dented"
+    },
+
+    {
+      "@id": "ccir:Scoop_18.1cc_Light_Blue_Film_Wrapped",
+      "@type": "ccir:Product"
+    },
+    {
+      "@id": "ccir:Spoon_Plastic_Peach_15.6ml",
+      "@type": "ccir:Product"
+    },
+    {
+      "@id": "ccir:Scoop_19.8cc_Dark_Blue",
+      "@type": "ccir:Product"
+    },
+    {
+      "@id": "ccir:V10_Impeller",
+      "@type": "ccir:Product"
+    },
+
+    {
+      "@id": "ccir:TngXinYee",
+      "@type": "ccir:Person",
+      "ccir:name": "Tng Xin Yee",
+      "ccir:department": "QA",
+      "ccir:role": "QA Engineer"
+    },
+    {
+      "@id": "ccir:PriyaDarsini",
+      "@type": "ccir:Person",
+      "ccir:name": "Priya Darsini",
+      "ccir:department": "QA",
+      "ccir:role": "QA Engineer"
+    },
+    {
+      "@id": "ccir:MullaiArasan",
+      "@type": "ccir:Person",
+      "ccir:name": "Mullai Arasan",
+      "ccir:department": "QA",
+      "ccir:role": "Complaint Investigation Lead"
+    },
+    {
+      "@id": "ccir:GohPeiSun",
+      "@type": "ccir:Person",
+      "ccir:name": "Goh Pei Sun",
+      "ccir:department": "QA",
+      "ccir:role": "Snr QA Manager"
+    },
+    {
+      "@id": "ccir:YapShinYi",
+      "@type": "ccir:Person",
+      "ccir:name": "Yap Shin Yi",
+      "ccir:department": "QA",
+      "ccir:role": "Snr QA Engineer"
+    },
+    {
+      "@id": "ccir:Malathi",
+      "@type": "ccir:Person",
+      "ccir:name": "Malathi",
+      "ccir:department": "QA",
+      "ccir:role": "Microbiologist"
+    },
+    {
+      "@id": "ccir:Habeeb",
+      "@type": "ccir:Person",
+      "ccir:name": "Habeeb",
+      "ccir:department": "Production",
+      "ccir:role": "Asst. Production Manager"
+    },
+    {
+      "@id": "ccir:Peter",
+      "@type": "ccir:Person",
+      "ccir:name": "Peter",
+      "ccir:department": "Production",
+      "ccir:role": "Line Leader"
+    },
+    {
+      "@id": "ccir:SaguntalaJothi",
+      "@type": "ccir:Person",
+      "ccir:name": "Saguntala Jothi",
+      "ccir:department": "QA",
+      "ccir:role": "Asst QA Engineer"
+    },
+    {
+      "@id": "ccir:TayChitHeong",
+      "@type": "ccir:Person",
+      "ccir:name": "Tay Chit Heong",
+      "ccir:department": "Production",
+      "ccir:role": "Principal Process Engineer"
+    },
+    {
+      "@id": "ccir:LohKimSoon",
+      "@type": "ccir:Person",
+      "ccir:name": "Loh Kim Soon",
+      "ccir:department": "Maintenance",
+      "ccir:role": "Maintenance Engineer"
+    },
+    {
+      "@id": "ccir:NagalingamThangavelu",
+      "@type": "ccir:Person",
+      "ccir:name": "Nagalingam Thangavelu",
+      "ccir:department": "Production",
+      "ccir:role": "Tooling Manager"
+    },
+    {
+      "@id": "ccir:PonWeiSheng",
+      "@type": "ccir:Person",
+      "ccir:name": "Pon Wei Sheng",
+      "ccir:department": "PPNC",
+      "ccir:role": "Planner"
+    },
+    {
+      "@id": "ccir:YenLeong",
+      "@type": "ccir:Person",
+      "ccir:name": "Yen Leong",
+      "ccir:department": "Engineering",
+      "ccir:role": "Engineer – Corrective Action Coordinator"
+    },
+    {
+      "@id": "ccir:Balaji",
+      "@type": "ccir:Person",
+      "ccir:name": "Balaji",
+      "ccir:department": "Production",
+      "ccir:role": "Production Manager"
+    },
+    {
+      "@id": "ccir:ChiLoong",
+      "@type": "ccir:Person",
+      "ccir:name": "Chi Loong",
+      "ccir:department": "Production",
+      "ccir:role": "Production Leader – Containment Coordinator"
+    },
+
+    {
+      "@id": "ccir:rootCause_MDCC-2021-002",
+      "@type": "ccir:RootCause",
+      "ccir:complaint": "ccir:MDCC-2021-002",
+      "ccir:causeCategory": ["Man", "Material", "Method"],
+      "ccir:details": [
+        "Dirty hand gloves during roll film change",
+        "Contact with inner film surface",
+        "Wrapping film may possess biological contamination",
+        "Different microbiological test method (STL pour plate vs AMS filtration)"
+      ]
+    },
+    {
+      "@id": "ccir:rootCause_MDCC-2023-005",
+      "@type": "ccir:RootCause",
+      "ccir:complaint": "ccir:MDCC-2023-005",
+      "ccir:causeCategory": ["Machine"],
+      "ccir:details": ["Spoilt material hose clip → hose dropped → low PP material → colour variation"]
+    },
+    {
+      "@id": "ccir:rootCause_MDCC-2023-002",
+      "@type": "ccir:RootCause",
+      "ccir:complaint": "ccir:MDCC-2023-002",
+      "ccir:causeCategory": ["Machine"],
+      "ccir:details": ["Worn out air vent path → insufficient air release → sink mark → short molding"]
+    },
+    {
+      "@id": "ccir:rootCause_MDCC-2023-043",
+      "@type": "ccir:RootCause",
+      "ccir:complaint": "ccir:MDCC-2023-043",
+      "ccir:causeCategory": ["Machine"],
+      "ccir:details": [
+        "Flipper stopper hits top fins",
+        "Part too near vibratory bowl edge hits movable plate",
+        "Part not fully seated hits side wall"
+      ]
+    },
+
+    {
+      "@id": "ccir:ca_MDCC-2021-002_1",
+      "@type": "ccir:CorrectiveAction",
+      "ccir:complaint": "ccir:MDCC-2021-002",
+      "ccir:action": "Issue Quality Alert",
+      "ccir:owner": "ccir:TngXinYee",
+      "ccir:dueDate": "2021-03-05"
+    },
+    {
+      "@id": "ccir:pa_MDCC-2021-002_1",
+      "@type": "ccir:PreventiveAction",
+      "ccir:complaint": "ccir:MDCC-2021-002",
+      "ccir:action": "Adopt AMS micro test method (filtration)",
+      "ccir:owner": "ccir:Malathi",
+      "ccir:effectiveDate": "2021-04-05"
+    },
+
+    {
+      "@id": "ccir:ca_MDCC-2023-005_1",
+      "@type": "ccir:CorrectiveAction",
+      "ccir:complaint": "ccir:MDCC-2023-005",
+      "ccir:action": "Replace single hose clip with double hose clip",
+      "ccir:owner": "ccir:LohKimSoon",
+      "ccir:dueDate": "2023-02-02"
+    },
+    {
+      "@id": "ccir:pa_MDCC-2023-005_1",
+      "@type": "ccir:PreventiveAction",
+      "ccir:complaint": "ccir:MDCC-2023-005",
+      "ccir:action": "Change hose clip every 2 years; update GEN-PROD-008-55A",
+      "ccir:owner": "ccir:LohKimSoon",
+      "ccir:effectiveDate": "2023-02-01"
+    },
+
+    {
+      "@id": "ccir:ca_MDCC-2023-002_1",
+      "@type": "ccir:CorrectiveAction",
+      "ccir:complaint": "ccir:MDCC-2023-002",
+      "ccir:action": "Measure & adjust air vent depth/width during mold service",
+      "ccir:owner": "ccir:NagalingamThangavelu",
+      "ccir:dueDate": "2023-02-03"
+    },
+    {
+      "@id": "ccir:pa_MDCC-2023-002_1",
+      "@type": "ccir:PreventiveAction",
+      "ccir:complaint": "ccir:MDCC-2023-002",
+      "ccir:action": "Revise mold PM checklist GEN-PROD-007-06 to include air vent check",
+      "ccir:owner": "ccir:NagalingamThangavelu",
+      "ccir:effectiveDate": "2023-02-20"
+    },
+
+    {
+      "@id": "ccir:ca_MDCC-2023-043_1",
+      "@type": "ccir:CorrectiveAction",
+      "ccir:complaint": "ccir:MDCC-2023-043",
+      "ccir:action": "Replace flipper stopper with piston stopper",
+      "ccir:owner": "ccir:YenLeong",
+      "ccir:dueDate": "2023-05-12"
+    },
+    {
+      "@id": "ccir:ca_MDCC-2023-043_2",
+      "@type": "ccir:CorrectiveAction",
+      "ccir:complaint": "ccir:MDCC-2023-043",
+      "ccir:action": "Modify angle plate to move piston cylinder behind",
+      "ccir:owner": "ccir:YenLeong",
+      "ccir:dueDate": "2023-05-15"
+    },
+    {
+      "@id": "ccir:ca_MDCC-2023-043_3",
+      "@type": "ccir:CorrectiveAction",
+      "ccir:complaint": "ccir:MDCC-2023-043",
+      "ccir:action": "Install air blower with bracket to seat part fully",
+      "ccir:owner": "ccir:YenLeong",
+      "ccir:dueDate": "2023-06-19"
+    },
+    {
+      "@id": "ccir:pa_MDCC-2023-043_1",
+      "@type": "ccir:PreventiveAction",
+      "ccir:complaint": "ccir:MDCC-2023-043",
+      "ccir:action": "Update PWI04-DY-V10-001 and daily maintenance record",
+      "ccir:owner": "ccir:Adli",
+      "ccir:effectiveDate": "2023-06-22"
+    },
+
+    {
+      "@id": "ccir:implementationScope_V10",
+      "ccir:appliesToComplaint": "ccir:MDCC-2023-043",
+      "ccir:machines": ["IM-5A", "IM-12A", "IM-6A", "IM-7A"],
+      "ccir:products": ["V10 Impeller", "V10C Impeller"]
+    },
+    {
+      "@id": "ccir:implementationScope_hoseClip",
+      "ccir:appliesToComplaint": "ccir:MDCC-2023-005",
+      "ccir:machines": ["All machines in 18 JKC"],
+      "ccir:actionSummary": "Install double hose clips"
+    },
+    {
+      "@id": "ccir:implementationScope_moldPM",
+      "ccir:appliesToComplaint": "ccir:MDCC-2023-002",
+      "ccir:appliesToAllMolds": true
+    }
+  ]
+}

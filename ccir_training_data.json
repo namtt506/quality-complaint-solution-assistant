@@ -1,0 +1,74 @@
+[
+  {
+    "report_id": "MDCC-2023-057",
+    "product_and_customer_info": {
+      "product_name": "Library Tube, 1 Pack",
+      "complaint_type": "Labeling",
+      "customer_name": "Sandra Ye",
+      "event_description": "Illumina SG反馈收货人员发现批次1000015924的Library Tube, 1 Pack中有1箱(45EA)产品带有不同的批次号1000015923，与Illumina识别标签和运输文件不匹配。产品标签批次为1000015923，而纸箱标签批次为1000015924，存在不匹配。"
+    },
+    "problem_description": {
+      "event_description": "Illumina SG反馈收货人员发现批次1000015924的Library Tube, 1 Pack中有1箱(45EA)产品带有不同的批次号1000015923，与Illumina识别标签和运输文件不匹配。产品标签批次为1000015923，而纸箱标签批次为1000015924，存在不匹配。",
+      "sample_available": true,
+      "similar_complaint": false
+    },
+    "root_cause": {
+      "probable_causes": [
+        "批次1000015923和批次1000015924未正确区分"
+      ]
+    },
+    "corrective_preventive_actions": {
+      "corrections": [
+        "立即联系Illumina SG，安排召回批次1000015924中标签不匹配的45EA产品",
+        "提供正确批次标签的新产品进行替换",
+        "对退回产品进行质量检验和标签核对",
+        "实施产品标签和包装标签双重检查机制",
+        "建立标签打印和贴附的标准操作规程",
+        "对相关操作人员进行标签管理培训",
+        "升级批次追踪系统，增加防错功能",
+        "实施批次号自动核对机制",
+        "建立批次变更的审批流程"
+      ],
+      "preventive": [
+        "建立标签打印前的批次号核对流程",
+        "实施产品标签和包装标签的一致性检查",
+        "定期对标签管理系统进行审计和验证",
+        "加强员工在批次管理和标签操作方面的培训"
+      ]
+    },
+    "team_members": []
+  },
+  {
+    "report_id": "CC-2023-003",
+    "product_and_customer_info": {
+      "product_name": "Scoop 20.5cc Red",
+      "complaint_type": "微生物超标",
+      "customer_name": "ABC医疗公司",
+      "event_description": "客户在收货检验时发现产品微生物检测结果超标"
+    },
+    "problem_description": {
+      "event_description": "SPC检测结果: 820 cfu/25 scoops，规格要求: <500 cfu/25 scoops",
+      "sample_available": true,
+      "similar_complaint": false
+    },
+    "root_cause": {
+      "probable_causes": [
+        "包装工人手套交叉污染",
+        "卷膜更换过程中接触内表面"
+      ]
+    },
+    "corrective_preventive_actions": {
+      "corrections": [
+        "发布质量警报通知所有相关部门",
+        "隔离相关批次产品",
+        "启动全面调查程序"
+      ],
+      "preventive": [
+        "更新作业指导书要求每2小时更换手套",
+        "对卷膜库存进行定期拭子测试",
+        "增加包装过程中的质量检查点"
+      ]
+    },
+    "team_members": []
+  }
+]

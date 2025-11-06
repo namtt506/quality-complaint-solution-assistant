@@ -1,0 +1,113 @@
+%PDF-1.4
+1 0 obj
+<<
+/Title (客户投诉报告示例1)
+/Creator (Test PDF Generator)
+/Producer (Python PDF Library)
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Catalog
+/Pages 3 0 R
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Pages
+/Kids [4 0 R]
+/Count 1
+>>
+endobj
+
+4 0 obj
+<<
+/Type /Page
+/Parent 3 0 R
+/MediaBox [0 0 612 792]
+/Contents 5 0 R
+/Resources <<
+/Font <<
+/F1 6 0 R
+>>
+>>
+>>
+endobj
+
+5 0 obj
+<<
+/Length 200
+>>
+stream
+BT
+/F1 12 Tf
+50 700 Td
+(客户投诉报告1) Tj
+0 -30 Td
+(报告编号: CC-2023-001) Tj
+0 -20 Td
+(日期: 2023年10月15日) Tj
+0 -30 Td
+(产品信息:) Tj
+0 -20 Td
+(产品名称: Scoop 18.1cc Light Blue Film Wrapped) Tj
+0 -20 Td
+(批号: 210217) Tj
+0 -20 Td
+(数量: 10000件) Tj
+0 -30 Td
+(投诉详情:) Tj
+0 -20 Td
+(客户在收货检验时发现产品微生物检测结果超标。) Tj
+0 -20 Td
+(SPC检测结果: 730 cfu/25 scoops) Tj
+0 -20 Td
+(规格要求: <500 cfu/25 scoops) Tj
+0 -30 Td
+(根本原因初步分析:) Tj
+0 -20 Td
+(1. 包装工人手套交叉污染) Tj
+0 -20 Td
+(2. 卷膜更换过程中接触内表面) Tj
+0 -30 Td
+(建议措施:) Tj
+0 -20 Td
+(1. 发布质量警报) Tj
+0 -20 Td
+(2. 更新作业指导书要求每2小时更换手套) Tj
+0 -20 Td
+(3. 对卷膜库存进行拭子测试) Tj
+ET
+endstream
+endobj
+
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 7
+0000000000 65535 f 
+0000000010 00000 n 
+0000000100 00000 n 
+0000000150 00000 n 
+0000000220 00000 n 
+0000000400 00000 n 
+0000000650 00000 n 
+
+trailer
+<<
+/Size 7
+/Root 2 0 R
+/Info 1 0 R
+>>
+
+startxref
+700
+%%EOF

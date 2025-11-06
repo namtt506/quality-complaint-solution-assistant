@@ -1,0 +1,17 @@
+{
+  "data_paths": {
+    "ccir_file": "ccir_training_data.json",
+    "alpaca_file": "alpaca_training_data.json"
+  },
+  "model_params": {
+    "gnn_hidden_dim": 64,
+    "gnn_output_dim": 32,
+    "text_feature_dim": 768,
+    "fusion_dim": 128
+  },
+  "training_params": {
+    "epochs": 1,
+    "batch_size": 2,
+    "learning_rate": 0.0001
+  }
+}

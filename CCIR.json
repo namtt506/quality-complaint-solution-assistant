@@ -1,0 +1,356 @@
+[
+  {
+    "report_id": "MDCC-2021-002 Rev01",
+    "version": "Rev01",
+    "form_template": "GEN-CAPA-003-02K (01DEC2019)",
+    "product_and_customer_info": {
+      "date_complaint_received": "2021-03-02",
+      "complaint_received_by": "Tng Xin Yee",
+      "product_name": "Scoop 18.1cc Light Blue Film Wrapped",
+      "stl_complaint_no": "MDCC-2021-002 Rev 01",
+      "customer_complaint_no": "SEN-21-17",
+      "lot_number": "210217",
+      "stl_part_no": "M94-ABSC032",
+      "customer_part_no": "10058837",
+      "complainant": {
+        "name": "Muniandy",
+        "phone": "+65 6500 8707",
+        "address": "Abbott Manufacturing Singapore Private Limited, 26 Tuas South Avenue 10, Singapore 637437"
+      }
+    },
+    "team_members": [
+      {"name": "Goh Pei Sun", "department": "QA", "function": "Snr QA Manager"},
+      {"name": "Yap Shin Yi", "department": "QA", "function": "Snr QA Engineer"},
+      {"name": "Tng Xin Yee", "department": "QA", "function": "QA Engineer"},
+      {"name": "Malathi", "department": "QA", "function": "Microbiologist"},
+      {"name": "Habeeb", "department": "Production", "function": "Asst. Production Manager"},
+      {"name": "Peter", "department": "Production", "function": "Line Leader"}
+    ],
+    "problem_description": {
+      "complaint_type": "Micro test (SPC) result out of specification",
+      "sample_available": true,
+      "date_sample_received": "2021-03-05",
+      "similar_complaint": false,
+      "event_description": "SPC Result: 730 cfu/25 scoops; Specification: <500 cfu/25 scoops"
+    },
+    "containment_actions": {
+      "actions": [
+        "On-hold STL balance inventory of affected lot 210217",
+        "Scrap 3 AMS returned cartons (RMA#2300006138)",
+        "Perform micro tests on STL balance, AMS returned samples, and 3 consecutive lots"
+      ],
+      "recall_required": false
+    },
+    "root_cause": {
+      "method": "Fishbone analysis",
+      "probable_causes": [
+        "Packer hand gloves cross-contamination",
+        "Roll film changing process – contact with inner surface",
+        "Incoming wrapping film may possess biological contamination",
+        "Different microbiological testing methods between STL (pour plate, 10pcs) and AMS (filtration, 25pcs)"
+      ]
+    },
+    "corrective_preventive_actions": {
+      "corrections": [
+        "Issue Quality Alert (QA01.21)",
+        "Update WIs: GEN-PROD-006-W25, W27, W19 to require glove change every 2 hours and during roll change",
+        "Revise form GEN-PROD-006-W178-01",
+        "Perform swab testing on roll film inventory",
+        "Adopt AMS filtration method for micro testing"
+      ],
+      "implementation_dates": ["2021-03-05", "2021-04-22", "2021-05-03"]
+    },
+    "final_disposition": {
+      "credited_rma": "RMA#2300006138"
+    },
+    "review_approval": {
+      "performed_by": {"name": "TNG XIN YEE", "designation": "QA ENGINEER", "date": "2021-03-25"},
+      "approved_by": [
+        {"name": "GOH PEI SUN", "designation": "SNR QA MANAGER", "date": "2021-03-25"},
+        {"name": "ANDY TUA", "designation": "SNR OPERATION MANAGER", "date": "2021-03-25"},
+        {"name": "TAN SEU CHEAN", "designation": "PLANNING MANAGER", "date": "2021-03-25"}
+      ],
+      "report_submission_date": "2021-03-25"
+    }
+  },
+  {
+    "report_id": "MDCC-2021-002 Rev02",
+    "version": "Rev02",
+    "form_template": "GEN-CAPA-003-02K (01DEC2019)",
+    "product_and_customer_info": {
+      "date_complaint_received": "2021-03-02",
+      "complaint_received_by": "Tng Xin Yee",
+      "product_name": "Scoop 18.1cc Light Blue Film Wrapped",
+      "stl_complaint_no": "MDCC-2021-002 Rev 02",
+      "customer_complaint_no": "SEN-21-17",
+      "lot_number": "210217",
+      "stl_part_no": "M94-ABSC032",
+      "customer_part_no": "10058837",
+      "complainant": {
+        "name": "Muniandy",
+        "phone": "+656500 8707",
+        "address": "Abbott Manufacturing Singapore Private Limited, 26 Tuas South Avenue 10, Singapore 637437"
+      }
+    },
+    "team_members": [
+      {"name": "Goh Pei Sun", "department": "QA", "function": "Snr QA Manager"},
+      {"name": "Yap Shin Yi", "department": "QA", "function": "Snr QA Engineer"},
+      {"name": "Tng Xin Yee", "department": "QA", "function": "QA Engineer"},
+      {"name": "Malathi", "department": "QA", "function": "Microbiologist"},
+      {"name": "Habeeb", "department": "Production", "function": "Asst. Production Manager"},
+      {"name": "Peter", "department": "Production", "function": "Line Leader"}
+    ],
+    "problem_description": {
+      "complaint_type": "Micro test (SPC) result out of specification",
+      "sample_available": true,
+      "date_sample_received": "2021-03-05",
+      "similar_complaint": false,
+      "event_description": "SPC Result: 730 cfu/25 scoops; Specification: <500 cfu/25 scoops"
+    },
+    "containment_actions": {
+      "actions": [
+        "On-hold STL balance inventory of affected lot 210217",
+        "Scrap 3 AMS returned cartons (RMA#2300006138)",
+        "Perform micro tests – results show no abnormalities; balance inventory good to release"
+      ],
+      "recall_required": false
+    },
+    "root_cause": {
+      "method": "Fishbone analysis",
+      "probable_causes": [
+        "Packer hand gloves cross-contamination",
+        "Roll film changing process – contact with inner surface",
+        "Incoming wrapping film may possess biological contamination",
+        "Different microbiological testing methods between STL and AMS"
+      ]
+    },
+    "corrective_preventive_actions": {
+      "corrections": [
+        "Issue Quality Alert (Attachment 14)",
+        "Update WIs GEN-PROD-006-W25/W27 to require glove change every 2 hours",
+        "Update WIs to require glove change before/after roll film change and avoid touching inner film",
+        "Revise form GEN-PROD-006-W178-01",
+        "Swab test roll film inventory and quarterly in warehouse",
+        "Adopt AMS filtration method and track annually"
+      ],
+      "implementation_dates": ["2021-03-05", "2021-04-23", "2021-04-05"]
+    },
+    "final_disposition": {
+      "credited_rma": "RMA#2300006138"
+    },
+    "review_approval": {
+      "performed_by": {"name": "TNG XIN YEE", "designation": "QA ENGINEER", "date": "2021-04-23"},
+      "approved_by": [
+        {"name": "GOH PEI SUN", "designation": "SNR QA MANAGER", "date": "2021-04-23"},
+        {"name": "ANDY TUA", "designation": "SNR OPERATION MANAGER", "date": "2021-04-23"},
+        {"name": "TAN SEU CHEAN", "designation": "PLANNING MANAGER", "date": "2021-04-23"}
+      ],
+      "report_submission_date": "2021-04-23"
+    }
+  },
+  {
+    "report_id": "MDCC-2023-002 Rev02",
+    "version": "Rev02",
+    "form_template": "GEN-CAPA-003-02K (01DEC2019)",
+    "product_and_customer_info": {
+      "date_complaint_received": "2023-01-18",
+      "complaint_received_by": "Priya Darsini",
+      "product_name": "Scoop, 19.8cc, Dark blue",
+      "stl_complaint_no": "MDCC-2023-002",
+      "customer_complaint_no": "SEN-23-10",
+      "lot_number": "230111, 230112, 230113",
+      "stl_part_no": "M91-ABSC051",
+      "customer_part_no": "10056859",
+      "complainant": {
+        "name": "Muniandy Manikkam",
+        "phone": "+65 6500 8706",
+        "address": "Abbott Manufacturing Singapore Private Limited, 26 Tuas South Avenue 10, Singapore 637437"
+      }
+    },
+    "team_members": [
+      {"name": "Goh Pei Sun", "department": "QA", "function": "Snr QA Manager"},
+      {"name": "Priya Darsini", "department": "QA", "function": "QA Engineer"},
+      {"name": "Tay Chit Heong", "department": "Production", "function": "Principle Engineer"},
+      {"name": "Pon Wei Sheng", "department": "PPNC", "function": "Planner"},
+      {"name": "Nagalingam Thangavelu", "department": "Production", "function": "Tooling Manager"}
+    ],
+    "problem_description": {
+      "complaint_type": "Defect – Short molded scoops from cavity 54",
+      "sample_available": true,
+      "date_sample_received": null,
+      "similar_complaint": false,
+      "event_description": "6 short molded scoops found during incoming inspection in JIT lot 230111"
+    },
+    "containment_actions": {
+      "actions": [
+        "Sampling check on warehouse lots – no non-conformance found",
+        "Online sorting and tightened inspection (AQL 0.4)",
+        "Scrap 168,000 pcs returned from AMS (12 pallets)"
+      ],
+      "recall_required": false
+    },
+    "root_cause": {
+      "method": "5-Why + Simulation",
+      "probable_cause": "Worn out air vent path causing insufficient air release → sink mark → cavity blockage → short molded scoops"
+    },
+    "corrective_preventive_actions": {
+      "corrections": [
+        "Issue Quality Alert (QA 03.23)",
+        "Online sorting, tighter inspection, 4-hourly mold cleaning",
+        "Measure and adjust air vent depth/width during mold service"
+      ],
+      "preventive": [
+        "Revise mold PM checklist GEN-PROD-007-06D to include air vent measurement",
+        "Train production personnel"
+      ],
+      "implementation_dates": ["2023-01-18", "2023-02-03", "2023-02-21"]
+    },
+    "final_disposition": {
+      "credited_rma": "RMA-2023-015"
+    },
+    "review_approval": {
+      "performed_by": {"name": "PRIYADARSINI", "designation": "QA ENGINEER", "date": "2023-03-01"},
+      "approved_by": [
+        {"name": "GOH PEI SUN", "designation": "SNR QA MANAGER", "date": "2023-03-01"},
+        {"name": "LEE TZE KIANG", "designation": "OPERATIONS DIRECTOR", "date": "2023-03-01"},
+        {"name": "TAN SEU CHEAN", "designation": "PLANNING MANAGER", "date": "2023-03-01"}
+      ],
+      "report_submission_date": "2023-03-01"
+    }
+  },
+  {
+    "report_id": "MDCC-2023-005 Rev00",
+    "version": "Rev00",
+    "form_template": "GEN-CAPA-003-02K (01DEC2019)",
+    "product_and_customer_info": {
+      "date_complaint_received": "2023-01-31",
+      "complaint_received_by": "Priya Darsini",
+      "product_name": "Spoon Plastic Peach 15.6ml",
+      "stl_complaint_no": "MDCC-2023-005",
+      "customer_complaint_no": "NA",
+      "lot_number": "00015970",
+      "stl_part_no": "M91-WYNU160E",
+      "customer_part_no": "43706098",
+      "complainant": {
+        "name": "Bee Leng",
+        "phone": "+65 8113 9128",
+        "address": "Wyeth Nutritionals (Singapore) Pte Ltd, No. 1 Tuas South Avenue 4, Singapore 637609"
+      }
+    },
+    "team_members": [
+      {"name": "Saguntala Jothi", "department": "QA", "function": "Asst QA Engineer"},
+      {"name": "Tay Chit Heong", "department": "Production", "function": "Principal Process Engineer"},
+      {"name": "Loh Kim Soon", "department": "Maintenance", "function": "Maintenance Engineer"}
+    ],
+    "problem_description": {
+      "complaint_type": "Defect – Colour variation",
+      "sample_available": false,
+      "date_sample_received": null,
+      "similar_complaint": false,
+      "event_description": "50+ scoops with colour defects found during Wyeth’s production run"
+    },
+    "containment_actions": {
+      "actions": [
+        "100% sorting of all raw and wrapped scoops",
+        "Tighten sampling and inspection"
+      ],
+      "recall_required": false
+    },
+    "root_cause": {
+      "method": "5-Why + Simulation",
+      "probable_cause": "Material hose clip was spoilt → hose dropped off → low PP material in hopper dryer → colour variation"
+    },
+    "corrective_preventive_actions": {
+      "corrections": [
+        "Issue Quality Alert QA05.23",
+        "Replace single hose clip with double hose clip"
+      ],
+      "preventive": [
+        "Change hose clip every 2 years",
+        "Revise GEN-PROD-008-55A to monitor double hose clip changes"
+      ],
+      "implementation_dates": ["2023-01-31", "2023-02-02", "2023-02-16"]
+    },
+    "final_disposition": {
+      "credited_rma": null
+    },
+    "review_approval": {
+      "performed_by": {"name": "SAGUNTALA JOTHI", "designation": "ASST QA ENGINEER", "date": null},
+      "approved_by": [
+        {"name": "GOH PEI SUN", "designation": "SNR QA MANAGER", "date": null},
+        {"name": "LEE TZE KIANG", "designation": "SNR OPERATION MANAGER", "date": null},
+        {"name": "TAN SEU CHEAN", "designation": "PLANNING MANAGER", "date": null}
+      ],
+      "report_submission_date": null
+    }
+  },
+  {
+    "report_id": "MDCC-2023-043",
+    "version": "Rev00",
+    "form_template": "GEN-CAPA-003-02L (20MAR2023)",
+    "product_and_customer_info": {
+      "date_complaint_received": "2023-08-07",
+      "complaint_received_by": "Mullai Arasan",
+      "product_name": "V10 Impeller",
+      "stl_complaint_no": "MDCC-2023-043",
+      "customer_complaint_no": "NA",
+      "lot_number": "221020-M",
+      "stl_part_no": "C95-DYV10004",
+      "customer_part_no": "252962-01",
+      "complainant": {
+        "name": "Lovely May Cosico",
+        "phone": "NA",
+        "address": "Dyson Operations Ltd., Philippines."
+      }
+    },
+    "team_members": [
+      {"name": "Mullai Arasan", "department": "QA", "function": "Complaint investigation Lead"},
+      {"name": "Goh, Pei Sun", "department": "QA", "function": "Sr QA Manager"},
+      {"name": "Balaji", "department": "Production", "function": "Production Manager"},
+      {"name": "Chi Loong", "department": "Production", "function": "Production Leader"},
+      {"name": "Yen Leong", "department": "Engineering", "function": "Engineer"}
+    ],
+    "problem_description": {
+      "complaint_type": "Defect – Fins dented",
+      "sample_available": true,
+      "date_sample_received": null,
+      "similar_complaint": false,
+      "event_description": "Fins damaged during automated part loading from vibratory bowl"
+    },
+    "containment_actions": {
+      "actions": [
+        "On-hold in-house inventory",
+        "100% sorting of 107,100 pcs – no rejects found (already pre-sorted)"
+      ],
+      "recall_required": false
+    },
+    "root_cause": {
+      "method": "Fishbone + Simulation",
+      "probable_cause": "Machine-related: flipper stopper and movable plate hit impeller fins during loading"
+    },
+    "corrective_preventive_actions": {
+      "corrections": [
+        "Replace flipper stopper with piston stopper",
+        "Modify angle plate to move cylinder behind",
+        "Install air blower with bracket to seat part fully"
+      ],
+      "preventive": [
+        "Update PWI04-DY-V10-001",
+        "Update daily maintenance record for blower/piston"
+      ],
+      "implementation_dates": ["2023-05-12", "2023-06-19", "2023-06-26", "2023-04-20"]
+    },
+    "final_disposition": {
+      "credited_rma": null
+    },
+    "review_approval": {
+      "performed_by": {"name": "MULLAI ARASAN", "designation": "QUALITY ENGINEER", "date": null},
+      "approved_by": [
+        {"name": "GOH, PEI SUN", "designation": "DIRECTOR - QUALITY", "date": null},
+        {"name": "BALAJI", "designation": "PRODUCTION MANAGER", "date": null},
+        {"name": "TAN SEU CHEAN", "designation": "SNR MANAGER PLANNING", "date": null}
+      ],
+      "report_submission_date": null
+    }
+  }
+]

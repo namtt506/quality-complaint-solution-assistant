@@ -1,0 +1,442 @@
+[
+    {
+      "instruction": "Generate a concise English summary (≤150 words) of the customer complaint, including root cause and CAPA.",
+      "input": "Complaint ID: MDCC-2023-057, Product: Library Tube 1 Pack, Customer: Illumina SG, Issue: carton label lot 1000015924 vs product label lot 1000015923, 45 pcs mismatch.",
+      "output": "Illumina SG received 45 Library Tube 1 Pack units whose carton label showed lot 1000015924 while the product label carried lot 1000015923. Root cause: an operator reprinted labels during packing of lot 1000015923 and accidentally used the latest running lot number 1000015924. CAPA: (1) manual verification of work-order vs all labels until auto-system is live, (2) install auto-scanning to generate carton sub-labels from retail-box labels, (3) software validation, (4) update work instruction PWI-IM-VG-001, (5) staff training, (6) final inspection checklist, (7) update FMEA FM04-IM-005."
+    },
+    {
+      "instruction": "What was the root cause of complaint MDCC-2023-057?",
+      "input": "",
+      "output": "The operator assumed the current packing lot was the latest running lot and reprinted the carton label using the newest lot number, causing a lot-number mismatch between carton and product."
+    },
+    {
+      "instruction": "Generate a concise English summary (≤150 words) of the customer complaint, including root cause and CAPA.",
+      "input": "Complaint ID: MDCC-2023-053, Product: Assy Reagent Dry Cartridge Wave 2, Customer: Illumina SD, Issues: (1) 5 pcs missing floating lid, (2) 15 pcs missing floating lid passed leak tester without vision QC, (3) unapproved Leak Test 1 used for mass production.",
+      "output": "Illumina SD found 20 Assy Reagent Dry Cartridge Wave 2 units without floating lids; some had bypassed vision QC and an unapproved leak tester was used. Root causes: (1) Wave 1 and Wave 2 parts were mixed during Wave 2 build, (2) complex manual processes allowed human error, (3) line clearance after engineering tests was inadequate, (4) packaging materials looked identical. CAPA: (1) integrate vision inspection for floating-lid presence, (2) revise line-clearance SOP and form, (3) color-code packaging (purple label + green bag for W1, white label + transparent bag for W2), (4) launch automated traceability, (5) issue quality alert QA48.23, (6) machine-status identification."
+    },
+    {
+      "instruction": "What was the root cause of complaint MDCC-2023-053?",
+      "input": "",
+      "output": "Mix-up of Wave 1 and Wave 2 sub-assemblies, complex manual processes, inadequate line clearance after engineering runs, and identical packaging materials that made differentiation difficult."
+    },
+    {
+      "instruction": "Generate a short English summary of a labeling mix-up complaint.",
+      "input": "5 pcs Library Tube 24 Pack, carton lot A, product lot B, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge received 5 Library Tube 24 Pack units where the carton showed lot A and the product label showed lot B. Root cause: operator selected the wrong label file. CAPA: barcode scanning before print, color-coded label reels, daily label-verification checklist."
+    },
+    {
+      "instruction": "Generate a short English summary of a missing-component complaint.",
+      "input": "3 pcs Assy Reagent Cartridge Wave 1, missing floating lid, customer Illumina SD.",
+      "output": "Illumina SD found 3 Assy Reagent Cartridge Wave 1 units without floating lids. Root cause: manual assembly step skipped. CAPA: vision system at weld station, poke-yoke fixture, operator self-check checklist."
+    },
+    {
+      "instruction": "Generate a short English summary of a particulate complaint.",
+      "input": "1 pc NovaSeq 6000Dx Library Tube, foreign particle inside, customer Illumina SG.",
+      "output": "Illumina SG discovered a foreign particle inside 1 NovaSeq 6000Dx Library Tube. Root cause: inadequate cleaning of assembly fixture. CAPA: revised cleaning SOP, particle counter in clean room, weekly fixture audit."
+    },
+    {
+      "instruction": "Generate a short English summary of a sterility breach complaint.",
+      "input": "10 pcs Library Tube 1 Pack, seal compromised, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge received 10 Library Tube 1 Pack units with compromised seals. Root cause: heat-seal temperature drift. CAPA: install SPC chart on sealer, daily seal-strength test, operator training on seal inspection."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot-number sequence break complaint.",
+      "input": "50 pcs Assy RC Wave 2, SN jump from LA0051234 to LA0051300, customer Illumina SD.",
+      "output": "Illumina SD noted a SN jump in 50 Assy RC Wave 2 units. Root cause: printer skipped numbers during ribbon change. CAPA: auto-verify SN sequence, printer maintenance log, vision-based SN reader."
+    },
+    {
+      "instruction": "Generate a short English summary of a carton quantity short complaint.",
+      "input": "Carton labelled 45 pcs, actual 44 pcs, customer Illumina SG.",
+      "output": "Illumina SG found a carton labelled 45 pcs but contained 44 pcs. Root cause: scale drift during counting. CAPA: daily scale calibration, weight-based counting system, random carton weight check."
+    },
+    {
+      "instruction": "Generate a short English summary of a damaged packaging complaint.",
+      "input": "2 pcs Library Tube 1 Pack, crushed corners, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge received 2 Library Tube 1 Pack units with crushed corners. Root cause: conveyor belt speed mismatch. CAPA: install soft-drop ramp, line speed SPC, operator visual check at out-feed."
+    },
+    {
+      "instruction": "Generate a short English summary of a barcode unreadable complaint.",
+      "input": "1 pc Assy Reagent Cartridge, barcode smeared, customer Illumina SD.",
+      "output": "Illumina SD reported 1 Assy Reagent Cartridge with a smeared barcode. Root cause: inkjet nozzle partially blocked. CAPA: daily nozzle cleaning, vision-based print quality check, backup thermal-transfer printer."
+    },
+    {
+      "instruction": "Generate a short English summary of a RFID failure complaint.",
+      "input": "5 pcs Library Tube 24 Pack, RFID not detected, customer Illumina SG.",
+      "output": "Illumina SG found 5 Library Tube 24 Pack units with undetectable RFID. Root cause: RFID chip placement offset. CAPA: vision-guided placement, inline RFID reader, placement accuracy SPC."
+    },
+    {
+      "instruction": "Generate a short English summary of a colour shade deviation complaint.",
+      "input": "100 pcs NovaSeq 6000Dx Library Tube, label colour darker than spec, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge received 100 NovaSeq 6000Dx Library Tube units with labels darker than specification. Root cause: ink viscosity drift. CAPA: hourly ink viscosity check, colour spectrophotometer, automatic ink feeder."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue residue complaint.",
+      "input": "3 pcs Assy Reagent Cartridge, excess glue on surface, customer Illumina SD.",
+      "output": "Illumina SD noted 3 Assy Reagent Cartridge units with excess glue on the surface. Root cause: glue dispenser pressure too high. CAPA: daily dispenser calibration, vision-based glue inspection, pressure SPC chart."
+    },
+    {
+      "instruction": "Generate a short English summary of a needle puncture complaint.",
+      "input": "1 pc Library Tube 1 Pack, needle hole in seal, customer Illumina SG.",
+      "output": "Illumina SG discovered 1 Library Tube 1 Pack with a needle hole in the seal. Root cause: accidental puncture during sampling. CAPA: blunt-tip sampling needle, sampling SOP revision, operator retraining."
+    },
+    {
+      "instruction": "Generate a short English summary of a weight deviation complaint.",
+      "input": "20 pcs Assy RC Wave 1, weight 5 % below spec, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge found 20 Assy RC Wave 1 units weighing 5 % below specification. Root cause: reagent dispense volume drift. CAPA: daily dispense calibration, weight-based SPC, automatic dispense feedback."
+    },
+    {
+      "instruction": "Generate a short English summary of a seal integrity complaint.",
+      "input": "8 pcs Library Tube 1 Pack, seal peel strength low, customer Illumina SD.",
+      "output": "Illumina SD received 8 Library Tube 1 Pack units with low seal peel strength. Root cause: sealing temperature too low. CAPA: temperature SPC, daily peel-strength test, sealing jaw maintenance schedule."
+    },
+    {
+      "instruction": "Generate a short English summary of a vision QC miss complaint.",
+      "input": "30 pcs Assy Reagent Cartridge, dent not detected, customer Illumina SG.",
+      "output": "Illumina SG found 30 Assy Reagent Cartridge units with dents that were not detected. Root cause: vision system lighting angle drift. CAPA: weekly lighting calibration, golden sample check, AI vision retraining."
+    },
+    {
+      "instruction": "Generate a short English summary of a documentation error complaint.",
+      "input": "1 shipment Library Tube 1 Pack, COA date typo, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge received a shipment with COA containing a date typo. Root cause: manual data entry error. CAPA: COA template auto-population, double-entry verification, digital signature workflow."
+    },
+    {
+      "instruction": "Generate a short English summary of a pallet overheight complaint.",
+      "input": "1 pallet Library Tube 24 Pack, height 15 cm above spec, customer Illumina SD.",
+      "output": "Illumina SD received 1 pallet of Library Tube 24 Pack 15 cm above specification. Root cause: excess overwrap layers. CAPA: overwrap layer counter, height sensor at strapping station, operator SOP refresh."
+    },
+    {
+      "instruction": "Generate a short English summary of a moisture ingress complaint.",
+      "input": "6 pcs Assy Reagent Cartridge, moisture inside pouch, customer Illumina SG.",
+      "output": "Illumina SG detected moisture inside 6 Assy Reagent Cartridge pouches. Root cause: pouch seal incomplete. CAPA: seal temperature SPC, vacuum decay test, pouch seal vision inspection."
+    },
+    {
+      "instruction": "Generate a short English summary of a static charge complaint.",
+      "input": "10 pcs NovaSeq 6000Dx Library Tube, labels curling, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge noted label curling on 10 NovaSeq 6000Dx Library Tube units. Root cause: static charge build-up. CAPA: ionizing blower at labeling head, anti-static wipes, humidity control."
+    },
+    {
+      "instruction": "Generate a short English summary of a shrink wrap tear complaint.",
+      "input": "4 pcs Library Tube 1 Pack, shrink film torn, customer Illumina SD.",
+      "output": "Illumina SD found 4 Library Tube 1 Pack units with torn shrink film. Root cause: tunnel temperature too high. CAPA: temperature SPC, film thickness check, tunnel speed optimization."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot traceability gap complaint.",
+      "input": "1 batch Assy RC Wave 2, missing upstream SN record, customer Illumina SG.",
+      "output": "Illumina SG discovered missing upstream serial number records for 1 batch of Assy RC Wave 2. Root cause: manual log not transferred to MES. CAPA: automated MES upload, barcode scan at each station, daily reconciliation report."
+    },
+    {
+      "instruction": "Generate a short English summary of a calibration overdue complaint.",
+      "input": "1 pc Assy Reagent Cartridge, scale calibration 2 days overdue, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge noted 1 Assy Reagent Cartridge produced on a scale 2 days overdue for calibration. Root cause: calibration schedule not updated. CAPA: automatic calendar reminder, calibration digital sign-off, monthly compliance audit."
+    },
+    {
+      "instruction": "Generate a short English summary of a foreign fibre complaint.",
+      "input": "2 pcs Library Tube 1 Pack, fibre inside tube, customer Illumina SD.",
+      "output": "Illumina SD found foreign fibre inside 2 Library Tube 1 Pack units. Root cause: operator clothing lint. CAPA: ESD garment policy, lint roller at station, weekly garment audit."
+    },
+    {
+      "instruction": "Generate a short English summary of a UV ink fade complaint.",
+      "input": "50 pcs Assy RC Wave 1, UV ink faded after 1 week, customer Illumina SG.",
+      "output": "Illumina SG reported UV ink fading on 50 Assy RC Wave 1 units after 1 week. Root cause: UV dosage too low. CAPA: UV intensity meter, daily dosage check, ink supplier qualification."
+    },
+    {
+      "instruction": "Generate a short English summary of a vacuum loss complaint.",
+      "input": "1 pc NovaSeq 6000Dx Library Tube, vacuum pouch inflated, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge received 1 NovaSeq 6000Dx Library Tube with an inflated vacuum pouch. Root cause: vacuum port not sealed. CAPA: vacuum sealer parameter SPC, port vision inspection, burst test sampling."
+    },
+    {
+      "instruction": "Generate a short English summary of a drop test failure complaint.",
+      "input": "1 carton Library Tube 24 Pack, seal rupture after 1 m drop, customer Illumina SD.",
+      "output": "Illumina SD drop-tested 1 carton of Library Tube 24 Pack and observed seal rupture after 1 m drop. Root cause: seal width below spec. CAPA: seal width SPC, drop test per ASTM D4169, seal jaw gap verification."
+    },
+    {
+      "instruction": "Generate a short English summary of a inkjet offset complaint.",
+      "input": "3 pcs Assy Reagent Cartridge, barcode offset 2 mm, customer Illumina SG.",
+      "output": "Illumina SG found barcode offset by 2 mm on 3 Assy Reagent Cartridge units. Root cause: conveyor belt vibration. CAPA: belt tension check, anti-vibration pad, encoder feedback on printer."
+    },
+    {
+      "instruction": "Generate a short English summary of a humidity card miss complaint.",
+      "input": "1 shipment Library Tube 1 Pack, missing humidity indicator, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge received a shipment of Library Tube 1 Pack without humidity indicators. Root cause: operator forgot to insert card. CAPA: poke-yoke magazine empty sensor, checklist at sealing station, camera verification."
+    },
+    {
+      "instruction": "Generate a short English summary of a laser weld splash complaint.",
+      "input": "4 pcs Assy RC Wave 2, weld splash on surface, customer Illumina SD.",
+      "output": "Illumina SD noted weld splash on 4 Assy RC Wave 2 units. Root cause: laser power too high. CAPA: laser power SPC, weekly beam profiler, weld splash vision inspection."
+    },
+    {
+      "instruction": "Generate a short English summary of a pallet label miss complaint.",
+      "input": "1 pallet Library Tube 24 Pack, missing SSCC label, customer Illumina SG.",
+      "output": "Illumina SG received 1 pallet of Library Tube 24 Pack without SSCC label. Root cause: printer ribbon finished. CAPA: ribbon low-level sensor, backup printer, pallet label presence camera."
+    },
+    {
+      "instruction": "Generate a short English summary of a insert orientation complaint.",
+      "input": "6 pcs NovaSeq 6000Dx Library Tube, insert 180° reversed, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge found 6 NovaSeq 6000Dx Library Tube units with inserts rotated 180°. Root cause: vibratory bowl feeder orientation error. CAPA: bowl feeder vision check, insert orientation sensor, bowl speed optimization."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue cure time complaint.",
+      "input": "5 pcs Assy Reagent Cartridge, glue still tacky, customer Illumina SD.",
+      "output": "Illumina SD received 5 Assy Reagent Cartridge units with glue still tacky. Root cause: cure time too short. CAPA: cure time SPC, inline temperature sensor, tack-free test sampling."
+    },
+    {
+      "instruction": "Generate a short English summary of a foil delamination complaint.",
+      "input": "2 pcs Library Tube 1 Pack, foil peeling at edge, customer Illumina SG.",
+      "output": "Illumina SG noted foil delamination at the edge of 2 Library Tube 1 Pack units. Root cause: foil adhesive incompatible with seal temperature. CAPA: foil supplier qualification, seal temperature DOE, peel-strength sampling."
+    },
+    {
+      "instruction": "Generate a short English summary of a conveyor stop complaint.",
+      "input": "1 shift Assy RC Wave 1, 3 unplanned stops, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge reported 3 unplanned conveyor stops during 1 shift of Assy RC Wave 1. Root cause: photo-eye misalignment. CAPA: daily photo-eye calibration, vibration-resistant mounts, stop-counter dashboard."
+    },
+    {
+      "instruction": "Generate a short English summary of a RFID duplicate complaint.",
+      "input": "2 pcs Library Tube 24 Pack, same RFID number, customer Illumina SD.",
+      "output": "Illumina SD discovered 2 Library Tube 24 Pack units with identical RFID numbers. Root cause: software did not increment counter. CAPA: unique ID algorithm check, database constraint, inline duplicate scan."
+    },
+    {
+      "instruction": "Generate a short English summary of a print head clog complaint.",
+      "input": "1 pc Assy Reagent Cartridge, barcode missing 2 mm strip, customer Illumina SG.",
+      "output": "Illumina SG found 1 Assy Reagent Cartridge with a 2 mm missing strip in the barcode. Root cause: print-head nozzle partially clogged. CAPA: weekly nozzle purge, vision-based print inspection, spare print-head policy."
+    },
+    {
+      "instruction": "Generate a short English summary of a shrink tunnel temperature complaint.",
+      "input": "1 batch Library Tube 1 Pack, shrink film cloudy, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge noted cloudy shrink film on 1 batch of Library Tube 1 Pack. Root cause: tunnel temperature too low. CAPA: temperature SPC, hourly film clarity check, automatic temperature alarm."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot history gap complaint.",
+      "input": "1 lot Assy RC Wave 2, missing laser weld parameter record, customer Illumina SD.",
+      "output": "Illumina SD found missing laser weld parameter records for 1 lot of Assy RC Wave 2. Root cause: operator forgot to save file. CAPA: auto-save function, parameter upload checklist, daily file audit."
+    },
+    {
+      "instruction": "Generate a short English summary of a packaging overhang complaint.",
+      "input": "1 pallet NovaSeq 6000Dx Library Tube, overhang 20 mm, customer Illumina SG.",
+      "output": "Illumina SG received 1 pallet of NovaSeq 6000Dx Library Tube with 20 mm overhang. Root cause: tray dimension out of spec. CAPA: incoming tray inspection, palletising robot teach-point verification, overhang vision check."
+    },
+    {
+      "instruction": "Generate a short English summary of a static shock complaint.",
+      "input": "1 operator Assy RC Wave 1, ESD shock during handling, customer Illumina Cambridge.",
+      "output": "An operator at Illumina Cambridge reported an ESD shock while handling Assy RC Wave 1 units. Root cause: wrist strap not grounded. CAPA: daily wrist-strap test, ESD floor audit, ionizing blower maintenance."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue nozzle drip complaint.",
+      "input": "3 pcs Library Tube 1 Pack, glue drip on label, customer Illumina SD.",
+      "output": "Illumina SD found glue drips on the labels of 3 Library Tube 1 Pack units. Root cause: nozzle retraction too slow. CAPA: nozzle drip-pan, retraction speed SPC, vision-based glue inspection."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot label smudge complaint.",
+      "input": "10 pcs Assy Reagent Cartridge, lot label smudged, customer Illumina SG.",
+      "output": "Illumina SG received 10 Assy Reagent Cartridge units with smudged lot labels. Root cause: ink drying time too short. CAPA: extended drying tunnel, ink curing verification, random smudge check."
+    },
+    {
+      "instruction": "Generate a short English summary of a conveyor belt wear complaint.",
+      "input": "1 shift Library Tube 24 Pack, belt fraying observed, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge observed conveyor belt fraying during 1 shift of Library Tube 24 Pack production. Root cause: belt tension too high. CAPA: weekly tension check, belt wear indicator, preventive replacement schedule."
+    },
+    {
+      "instruction": "Generate a short English summary of a vision camera blur complaint.",
+      "input": "5 pcs Assy RC Wave 2, barcode blurred, customer Illumina SD.",
+      "output": "Illumina SD found blurred barcodes on 5 Assy RC Wave 2 units. Root cause: camera lens contaminated. CAPA: daily lens cleaning, lens protection cover, image quality algorithm check."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot start-up skip complaint.",
+      "input": "1 lot Library Tube 1 Pack, first 10 SN not recorded, customer Illumina SG.",
+      "output": "Illumina SG discovered that the first 10 serial numbers of 1 lot of Library Tube 1 Pack were not recorded. Root cause: operator started machine before scanner ready. CAPA: scanner ready interlock, automatic SN capture, startup checklist."
+    },
+    {
+      "instruction": "Generate a short English summary of a humidity excursion complaint.",
+      "input": "1 shift Assy Reagent Cartridge, RH 75 % vs 60 % spec, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge recorded RH at 75 % during 1 shift of Assy Reagent Cartridge production vs 60 % spec. Root cause: HVAC sensor drift. CAPA: sensor calibration schedule, RH alarm, backup dehumidifier."
+    },
+    {
+      "instruction": "Generate a short English summary of a label edge lift complaint.",
+      "input": "7 pcs NovaSeq 6000Dx Library Tube, label peeling at corner, customer Illumina SD.",
+      "output": "Illumina SD noted label edge lifting on 7 NovaSeq 6000Dx Library Tube units. Root cause: substrate temperature too low. CAPA: pre-label substrate heater, adhesion test hourly, edge-press roller."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue mix ratio complaint.",
+      "input": "1 batch Assy RC Wave 1, glue ratio 1:1.1 vs 1:1 spec, customer Illumina SG.",
+      "output": "Illumina SG found glue mix ratio 1:1.1 vs 1:1 specification in 1 batch of Assy RC Wave 1. Root cause: dispenser setting drift. CAPA: ratio check at start-up, flow meter calibration, inline refractometer."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot end sample miss complaint.",
+      "input": "1 lot Library Tube 24 Pack, last 5 pcs not sampled, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge discovered that the last 5 pcs of 1 lot of Library Tube 24 Pack were not sampled. Root cause: operator miscounted. CAPA: auto-sample counter, end-of-lot alarm, supervisor double-check."
+    },
+    {
+      "instruction": "Generate a short English summary of a static attract dust complaint.",
+      "input": "12 pcs Library Tube 1 Pack, dust on inside wall, customer Illumina SD.",
+      "output": "Illumina SD found dust on the inside wall of 12 Library Tube 1 Pack units. Root cause: static attraction during assembly. CAPA: ionizing air gun at assembly, ESD flooring, weekly ionizer balance check."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot card error complaint.",
+      "input": "1 lot Assy RC Wave 2, quantity typo on lot card, customer Illumina SG.",
+      "output": "Illumina SG found a quantity typo on the lot card of 1 lot of Assy RC Wave 2. Root cause: manual transcription error. CAPA: barcode scan into MES, auto-populate lot card, digital sign-off."
+    },
+    {
+      "instruction": "Generate a short English summary of a packaging tape overlap complaint.",
+      "input": "1 carton Library Tube 1 Pack, tape overlap 50 %, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge received 1 carton of Library Tube 1 Pack with 50 % tape overlap. Root cause: tape head guide worn. CAPA: weekly guide inspection, tape tension SPC, spare tape head policy."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot hold release miss complaint.",
+      "input": "1 lot NovaSeq 6000Dx Library Tube, released without QA sign-off, customer Illumina SD.",
+      "output": "Illumina SD discovered 1 lot of NovaSeq 6000Dx Library Tube was released without QA sign-off. Root cause: MES release button clicked too early. CAPA: dual-authorisation release, QA digital stamp, release time-stamp lock."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue pot life expiry complaint.",
+      "input": "1 shift Assy Reagent Cartridge, pot life exceeded by 30 min, customer Illumina SG.",
+      "output": "Illumina SG noted that glue pot life was exceeded by 30 min during 1 shift of Assy Reagent Cartridge production. Root cause: timer not reset. CAPA: automatic pot-life timer, colour-change indicator, supervisor hourly check."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot history PDF corrupt complaint.",
+      "input": "1 lot Library Tube 1 Pack, PDF file cannot open, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge could not open the PDF lot history file for 1 lot of Library Tube 1 Pack. Root cause: file transfer interrupted. CAPA: auto-retry upload, PDF integrity check, redundant cloud backup."
+    },
+    {
+      "instruction": "Generate a short English summary of a conveyor speed drift complaint.",
+      "input": "1 shift Library Tube 24 Pack, speed 5 % above setpoint, customer Illumina SD.",
+      "output": "Illumina SD recorded conveyor speed 5 % above setpoint during 1 shift of Library Tube 24 Pack. Root cause: encoder wheel slip. CAPA: weekly encoder tension check, speed feedback loop, belt replacement schedule."
+    },
+    {
+      "instruction": "Generate a short English summary of a label liner tear complaint.",
+      "input": "5 pcs Assy RC Wave 2, liner tear during apply, customer Illumina SG.",
+      "output": "Illumina SG experienced liner tear during application on 5 Assy RC Wave 2 units. Root cause: liner tension too high. CAPA: liner tension SPC, low-tack liner trial, applicator roller polish."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot start time late complaint.",
+      "input": "1 lot NovaSeq 6000Dx Library Tube, start 30 min late, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge noted 1 lot of NovaSeq 6000Dx Library Tube started 30 min late. Root cause: pre-start checklist not signed. CAPA: digital checklist with timer, automatic alert to supervisor, shift handover SOP."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue bead width complaint.",
+      "input": "1 batch Assy RC Wave 1, bead width 1.2 mm vs 1.0 mm spec, customer Illumina SD.",
+      "output": "Illumina SD measured glue bead width 1.2 mm vs 1.0 mm spec in 1 batch of Assy RC Wave 1. Root cause: nozzle wear. CAPA: weekly nozzle microscope check, bead width vision gauge, nozzle change schedule."
+    },
+    {
+      "instruction": "Generate a short English summary of a static bag open complaint.",
+      "input": "3 pcs Library Tube 1 Pack, static shielding bag open, customer Illumina SG.",
+      "output": "Illumina SG found 3 Library Tube 1 Pack units with open static shielding bags. Root cause: seal bar temperature low. CAPA: seal bar temperature SPC, daily seal pull test, bag presence sensor."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot quantity overrun complaint.",
+      "input": "1 work order Assy Reagent Cartridge, 100 pcs over plan, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge noticed 100 pcs over plan for 1 work order of Assy Reagent Cartridge. Root cause: MES quantity not locked. CAPA: quantity release workflow, automatic overproduction alert, planner approval gate."
+    },
+    {
+      "instruction": "Generate a short English summary of a vision light intensity complaint.",
+      "input": "1 shift Library Tube 1 Pack, light intensity 10 % below spec, customer Illumina SD.",
+      "output": "Illumina SD recorded light intensity 10 % below spec during 1 shift of Library Tube 1 Pack. Root cause: LED driver ageing. CAPA: weekly light meter check, LED lifetime tracking, spare LED module."
+    },
+    {
+      "instruction": "Generate a short English summary of a pallet strap break complaint.",
+      "input": "1 pallet NovaSeq 6000Dx Library Tube, strap broke during lift, customer Illumina SG.",
+      "output": "Illumina SG had 1 pallet of NovaSeq 6000Dx Library Tube whose strap broke during lifting. Root cause: strap tension too high. CAPA: strap tension SPC, strap material DOE, pallet weight sticker."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot history version complaint.",
+      "input": "1 lot Library Tube 24 Pack, history version not latest, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge found that the lot history version for 1 lot of Library Tube 24 Pack was not the latest. Root cause: document control lapse. CAPA: automatic version control, document release gate, periodic audit."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue cure temperature complaint.",
+      "input": "1 batch Assy RC Wave 2, cure temp 5 °C below spec, customer Illumina SD.",
+      "output": "Illumina SD measured cure temperature 5 °C below spec for 1 batch of Assy RC Wave 2. Root cause: oven sensor drift. CAPA: sensor calibration schedule, oven temperature mapping, automatic temperature alarm."
+    },
+    {
+      "instruction": "Generate a short English summary of a label rewind tension complaint.",
+      "input": "5 pcs Library Tube 1 Pack, label wrinkles, customer Illumina SG.",
+      "output": "Illumina SG noted label wrinkles on 5 Library Tube 1 Pack units. Root cause: rewind tension too low. CAPA: tension SPC, anti-wrinkle roller, rewind speed optimization."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot end time early complaint.",
+      "input": "1 lot Assy Reagent Cartridge, finished 20 min early, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge found 1 lot of Assy Reagent Cartridge finished 20 min early. Root cause: operator rushed final count. CAPA: automatic cycle-time target, supervisor sign-off, rush alarm."
+    },
+    {
+      "instruction": "Generate a short English summary of a vision camera focus complaint.",
+      "input": "1 shift Library Tube 1 Pack, focus blur detected, customer Illumina SD.",
+      "output": "Illumina SD detected focus blur during 1 shift of Library Tube 1 Pack. Root cause: camera lens drift. CAPA: daily focus check, auto-focus algorithm, lens lock ring."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue pot changeover complaint.",
+      "input": "1 lot NovaSeq 6000Dx Library Tube, pot changeover not recorded, customer Illumina SG.",
+      "output": "Illumina SG found that glue pot changeover for 1 lot of NovaSeq 6000Dx Library Tube was not recorded. Root cause: operator forgot to scan. CAPA: pot changeover barcode scan, automatic log, supervisor checklist."
+    },
+    {
+      "instruction": "Generate a short English summary of a pallet top sheet miss complaint.",
+      "input": "1 pallet Library Tube 24 Pack, top sheet missing, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge received 1 pallet of Library Tube 24 Pack without a top sheet. Root cause: sheet out-of-stock sensor failed. CAPA: low-sheet alarm, backup magazine, operator top-sheet checklist."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot card signature miss complaint.",
+      "input": "1 lot Assy RC Wave 1, QA signature missing, customer Illumina SD.",
+      "output": "Illumina SD noted that the QA signature was missing on the lot card for 1 lot of Assy RC Wave 1. Root cause: operator bypassed signature step. CAPA: digital signature enforcement, signature checklist, supervisor random audit."
+    },
+    {
+      "instruction": "Generate a short English summary of a static charge test fail complaint.",
+      "input": "1 shift Library Tube 1 Pack, static > 100 V, customer Illumina SG.",
+      "output": "Illumina SG measured static charge > 100 V during 1 shift of Library Tube 1 Pack. Root cause: ionizer bar failed. CAPA: weekly ionizer balance check, spare ionizer bar, static alarm."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue nozzle offset complaint.",
+      "input": "3 pcs Assy Reagent Cartridge, glue bead 1 mm offset, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge found glue bead offset by 1 mm on 3 Assy Reagent Cartridge units. Root cause: nozzle alignment drift. CAPA: daily nozzle vision alignment, offset SPC, alignment jig verification."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot history upload miss complaint.",
+      "input": "1 lot Library Tube 24 Pack, upload failed, customer Illumina SD.",
+      "output": "Illumina SD discovered that lot history upload failed for 1 lot of Library Tube 24 Pack. Root cause: network interruption. CAPA: auto-retry upload, upload success confirmation, redundant connection."
+    },
+    {
+      "instruction": "Generate a short English summary of a pallet weight exceed complaint.",
+      "input": "1 pallet NovaSeq 6000Dx Library Tube, 50 kg over limit, customer Illumina SG.",
+      "output": "Illumina SG received 1 pallet of NovaSeq 6000Dx Library Tube 50 kg over the limit. Root cause: excess overwrap layers. CAPA: layer counter verification, weight alarm at strapping, pallet weight sticker."
+    },
+    {
+      "instruction": "Generate a short English summary of a vision light colour complaint.",
+      "input": "1 shift Assy RC Wave 2, LED colour shift detected, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge detected LED colour shift during 1 shift of Assy RC Wave 2. Root cause: LED driver ageing. CAPA: LED lifetime tracking, colour meter check, spare LED module."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue mix validation miss complaint.",
+      "input": "1 batch Library Tube 1 Pack, mix ratio not validated, customer Illumina SD.",
+      "output": "Illumina SD found that glue mix ratio was not validated for 1 batch of Library Tube 1 Pack. Root cause: validation schedule overlooked. CAPA: automatic validation reminder, ratio validation log, monthly compliance audit."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot start approval miss complaint.",
+      "input": "1 lot Assy Reagent Cartridge, started without approval, customer Illumina SG.",
+      "output": "Illumina SG discovered that 1 lot of Assy Reagent Cartridge was started without approval. Root cause: operator bypassed approval gate. CAPA: dual-authorisation start, digital approval stamp, supervisor random audit."
+    },
+    {
+      "instruction": "Generate a short English summary of a pallet strap position complaint.",
+      "input": "1 pallet Library Tube 24 Pack, strap 2 cm off centre, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge noted strap position 2 cm off centre on 1 pallet of Library Tube 24 Pack. Root cause: strap guide worn. CAPA: weekly guide inspection, strap position vision check, guide replacement schedule."
+    },
+    {
+      "instruction": "Generate a short English summary of a static bag seal weak complaint.",
+      "input": "8 pcs NovaSeq 6000Dx Library Tube, seal peel < 1 N, customer Illumina SD.",
+      "output": "Illumina SD measured seal peel strength < 1 N on 8 NovaSeq 6000Dx Library Tube units. Root cause: seal temperature too low. CAPA: temperature SPC, daily peel test, seal jaw gap verification."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot end clean-up miss complaint.",
+      "input": "1 shift Library Tube 1 Pack, debris not removed, customer Illumina SG.",
+      "output": "Illumina SG found debris not removed at the end of 1 shift of Library Tube 1 Pack. Root cause: operator skipped clean-up. CAPA: end-of-shift clean-up checklist, supervisor sign-off, 5S audit score."
+    },
+    {
+      "instruction": "Generate a short English summary of a glue bead continuity complaint.",
+      "input": "1 pc Assy RC Wave 1, bead interrupted 2 mm, customer Illumina Cambridge.",
+      "output": "Illumina Cambridge found a 2 mm interruption in the glue bead on 1 Assy RC Wave 1 unit. Root cause: nozzle momentary clog. CAPA: inline bead vision check, nozzle pressure monitor, auto-purge cycle."
+    },
+    {
+      "instruction": "Generate a short English summary of a pallet top board crack complaint.",
+      "input": "1 pallet Assy RC Wave 2, top board cracked, customer Illumina SD.",
+      "output": "Illumina SD found a cracked top board on 1 pallet of Assy RC Wave 2. Root cause: board quality below spec. CAPA: incoming board inspection, pallet repair SOP, supplier qualification audit."
+    },
+    {
+      "instruction": "Generate a short English summary of a lot history PDF corrupt complaint.",
+      "input": "1 lot Library Tube 24 Pack, PDF file corrupt, customer Illumina SG.",
+      "output": "Illumina SG could not open the PDF lot history file for 1 lot of Library Tube 24 Pack. Root cause: file transfer interrupted. CAPA: auto-retry upload, PDF integrity check, redundant cloud backup."
+    }
+  ]
